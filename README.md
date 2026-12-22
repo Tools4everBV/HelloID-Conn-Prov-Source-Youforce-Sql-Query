@@ -1,23 +1,16 @@
-# HelloID-Conn-Prov-Source-Raet-Beaufort-Sql-Query
+# HelloID-Conn-Prov-Source-Youforce-Sql-Query
 
 | :information_source: Information |
 |:---------------------------|
 | This repository contains the connector and configuration code only. The implementer is responsible to acquire the connection details such as username, password, certificate, etc. You might even need to sign a contract or agreement with the supplier before implementing this connector. Please contact the client's application manager to coordinate the connector requirements.       |
 <br />
 <p align="center">
-  <img src="https://www.tools4ever.nl/connector-logos/vismaraet-logo.png" width="500">
+  <img src="https://github.com/Tools4everBV/HelloID-Conn-Prov-Source-Youforce-Sql-Query/blob/main/Logo.png?raw=true">
 </p>
-
-## Versioning
-| Version | Description | Date |
-| - | - | - |
-| 1.1.0   | Updated logging and added thresholds filter to exclude contracts of past (outside of specified threshold) | 2022/05/23  |
-| 1.0.0   | Initial release | 2021/05/20  |
 
 <!-- TABLE OF CONTENTS -->
 ## Table of Contents
-- [HelloID-Conn-Prov-Source-Raet-Beaufort-Sql-Query](#helloid-conn-prov-source-raet-beaufort-sql-query)
-  - [Versioning](#versioning)
+- [HelloID-Conn-Prov-Source-Youforce-Sql-Query](#helloid-conn-prov-source-youforce-sql-query)
   - [Table of Contents](#table-of-contents)
   - [Introduction](#introduction)
   - [Getting started](#getting-started)
@@ -30,7 +23,7 @@
   - [HelloID docs](#helloid-docs)
 
 ## Introduction
-_HelloID-Conn-Prov-Source-Raet-Beaufort-Sql-Query is a _source_ connector. By using this connector you will have the ability to retrieve employee and contract data from the HR Core Pulic On-Premises (previously known as Beaufort) HR system. The data will be queried directly from the SQL database itself and therefore has to be run On-Prem.
+_HelloID-Conn-Prov-Source-Youforce-Sql-Query is a _source_ connector. By using this connector you will have the ability to retrieve employee and contract data from the HR Core Pulic On-Premises (previously known as Beaufort) HR system. The data will be queried directly from the SQL database itself and therefore has to be run On-Prem.
 The HelloID connector consists of the template scripts shown in the following table.
 
 
